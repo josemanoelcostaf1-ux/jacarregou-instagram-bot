@@ -1,7 +1,7 @@
 [
   {
     "id": "jc-m01",
-    "date": "2027-01-06T12:00:00-03:00",
+    "date": "2026-12-30T13:30:00-03:00",
     "approved": true,
     "caption": "Preço, taxa de ativação e tempo de tolerância: três coisas para olhar antes de carregar.\nNo Já Carregou elas aparecem antes de iniciar. A rede está começando por Fortaleza: abra o mapa e veja as estações disponíveis.\n#carroeletrico #fortaleza #recarga",
     "type": "carousel",
@@ -17,7 +17,7 @@
   },
   {
     "id": "jc-m01-story",
-    "date": "2027-01-06T18:00:00-03:00",
+    "date": "2026-12-30T18:00:00-03:00",
     "type": "story",
     "media": "media/jc-m01-story.jpg",
     "approved": true
