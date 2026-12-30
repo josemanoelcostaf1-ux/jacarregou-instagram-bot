@@ -21,5 +21,28 @@
     "type": "story",
     "media": "media/jc-m01-story.jpg",
     "approved": true
+  },
+  {
+    "id": "jc-m02",
+    "date": "2027-01-02T12:00:00-03:00",
+    "approved": true,
+    "caption": "R$ 30 ÷ preço do kWh × km por kWh do seu carro. Pronto.\nSe a estação cobrar taxa de ativação, desconte antes de dividir. O consumo muda com velocidade, ar-condicionado e trânsito.\nQuantos km por kWh o seu está fazendo?\n#carroeletrico #fortaleza #economia",
+    "type": "carousel",
+    "media": [
+      "media/jc-m02-01.jpg",
+      "media/jc-m02-02.jpg",
+      "media/jc-m02-03.jpg",
+      "media/jc-m02-04.jpg",
+      "media/jc-m02-05.jpg",
+      "media/jc-m02-06.jpg",
+      "media/jc-m02-07.jpg"
+    ]
+  },
+  {
+    "id": "jc-m02-story",
+    "date": "2027-01-02T18:00:00-03:00",
+    "type": "story",
+    "media": "media/jc-m02-story.jpg",
+    "approved": true
   }
 ]
