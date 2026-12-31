@@ -68,5 +68,29 @@
     "type": "story",
     "media": "media/jc-d02-story.jpg",
     "approved": true
+  },
+  {
+    "id": "jc-d04",
+    "date": "2027-01-11T12:00:00-03:00",
+    "approved": true,
+    "caption": "Faturamento não é lucro. Esta é a conta de uma recarga, linha por linha.\nOs números são um exemplo. Troque pelo seu custo de energia, a sua taxa e o seu imposto.\nSalve para fazer com o extrato na mão.\n#eletroposto #carroeletrico #financas",
+    "type": "carousel",
+    "media": [
+      "media/jc-d04-01.jpg",
+      "media/jc-d04-02.jpg",
+      "media/jc-d04-03.jpg",
+      "media/jc-d04-04.jpg",
+      "media/jc-d04-05.jpg",
+      "media/jc-d04-06.jpg",
+      "media/jc-d04-07.jpg",
+      "media/jc-d04-08.jpg"
+    ]
+  },
+  {
+    "id": "jc-d04-story",
+    "date": "2027-01-11T18:00:00-03:00",
+    "type": "story",
+    "media": "media/jc-d04-story.jpg",
+    "approved": true
   }
 ]
