@@ -44,5 +44,29 @@
     "type": "story",
     "media": "media/jc-m02-story.jpg",
     "approved": true
+  },
+  {
+    "id": "jc-d02",
+    "date": "2027-01-08T12:00:00-03:00",
+    "approved": true,
+    "caption": "Salve e mande para o seu sócio.\nSão sete perguntas simples. Vale fazer para qualquer plataforma, inclusive para a nossa.\nQual delas você não sabe responder hoje?\n#eletroposto #carroeletrico #gestao",
+    "type": "carousel",
+    "media": [
+      "media/jc-d02-01.jpg",
+      "media/jc-d02-02.jpg",
+      "media/jc-d02-03.jpg",
+      "media/jc-d02-04.jpg",
+      "media/jc-d02-05.jpg",
+      "media/jc-d02-06.jpg",
+      "media/jc-d02-07.jpg",
+      "media/jc-d02-08.jpg"
+    ]
+  },
+  {
+    "id": "jc-d02-story",
+    "date": "2027-01-08T18:00:00-03:00",
+    "type": "story",
+    "media": "media/jc-d02-story.jpg",
+    "approved": true
   }
 ]
