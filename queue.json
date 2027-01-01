@@ -92,5 +92,29 @@
     "type": "story",
     "media": "media/jc-d04-story.jpg",
     "approved": true
+  },
+  {
+    "id": "jc-d07",
+    "date": "2027-01-04T12:00:00-03:00",
+    "approved": true,
+    "caption": "Energia vendida no mês ÷ potência do carregador ÷ 30. Esse é o tempo que ele trabalha por dia.\nO resultado equivale a horas em potência cheia. Os números do carrossel são um exemplo, em valor bruto: energia, taxa, imposto e aluguel ainda saem daí.\nQuanto deu na sua estação?\n#eletroposto #carroeletrico #gestao #fortaleza",
+    "type": "carousel",
+    "media": [
+      "media/jc-d07-01.jpg",
+      "media/jc-d07-02.jpg",
+      "media/jc-d07-03.jpg",
+      "media/jc-d07-04.jpg",
+      "media/jc-d07-05.jpg",
+      "media/jc-d07-06.jpg",
+      "media/jc-d07-07.jpg",
+      "media/jc-d07-08.jpg"
+    ]
+  },
+  {
+    "id": "jc-d07-story",
+    "date": "2027-01-04T18:00:00-03:00",
+    "type": "story",
+    "media": "media/jc-d07-story.jpg",
+    "approved": true
   }
 ]
