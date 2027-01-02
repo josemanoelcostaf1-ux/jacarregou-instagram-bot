@@ -116,5 +116,28 @@
     "type": "story",
     "media": "media/jc-d07-story.jpg",
     "approved": true
+  },
+  {
+    "id": "jc-m04",
+    "date": "2027-01-06T12:00:00-03:00",
+    "approved": true,
+    "caption": "Estação, preço e saldo: confira os três antes de ligar o carro.\nA rede do Já Carregou está começando por Fortaleza. Para a estrada, confira também os aplicativos das estações do seu caminho.\nPara onde você vai nestas férias?\n#carroeletrico #fortaleza #viagem #ferias",
+    "type": "carousel",
+    "media": [
+      "media/jc-m04-01.jpg",
+      "media/jc-m04-02.jpg",
+      "media/jc-m04-03.jpg",
+      "media/jc-m04-04.jpg",
+      "media/jc-m04-05.jpg",
+      "media/jc-m04-06.jpg",
+      "media/jc-m04-07.jpg"
+    ]
+  },
+  {
+    "id": "jc-m04-story",
+    "date": "2027-01-06T18:00:00-03:00",
+    "type": "story",
+    "media": "media/jc-m04-story.jpg",
+    "approved": true
   }
 ]
